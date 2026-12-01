@@ -58,3 +58,4 @@ $env:SQLITE_DATABASE_PATH="dados/sup_gas.sqlite3"
 3. Informe o repositório e o arquivo principal `src/app.py`.
 4. Configure as variáveis `APP_ENV` e `MYSQL_DATABASE_URL`.
 5. Garanta que o MySQL esteja acessível pela nuvem.
+# mini_posto
