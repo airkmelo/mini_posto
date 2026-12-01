@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# SQLite
+*.sqlite
+*.sqlite3
+*.db
+
+# Ambientes e credenciais
+.env
+.env.*
+!.env.example
+secrets.toml
+
+# Ferramentas
+.uv/
+dist/
+build/
+*.egg-info/
+
+# Sistema operacional e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
